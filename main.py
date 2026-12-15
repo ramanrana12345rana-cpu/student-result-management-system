@@ -34,3 +34,6 @@ if len(marks) == 5:
         grade = "Fail"
 
     print("Grade:", grade)
+    
+else:
+    print("Invalid marks! Result cannot be calculated.")
